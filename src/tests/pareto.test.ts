@@ -1,0 +1,3 @@
+import{describe,it,expect}from'vitest';import{dominates,paretoFront}from'../engine/pareto';import type{Metrics}from'../engine/types';
+const a:Metrics={approach:'a',size:1,time:1,ops:4,memory:2},b:Metrics={approach:'b',size:1,time:2,ops:4,memory:3},c:Metrics={approach:'c',size:1,time:.5,ops:8,memory:5};
+describe('Pareto dominance',()=>{it('requires no worse on both and better on one',()=>{expect(dominates(a,b,'time','memory')).toBe(true);expect(dominates(a,c,'time','memory')).toBe(false)});it('keeps every non-dominated choice',()=>{expect(paretoFront([a,b,c],'time','memory').map(x=>x.approach)).toEqual(['a','c'])})});

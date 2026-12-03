@@ -1,0 +1,102 @@
+{
+  "trials": 15,
+  "unit": "milliseconds",
+  "rows": [
+    {
+      "approach": "space",
+      "size": 5,
+      "time_ms": 0.0008330007403856143,
+      "peak_bytes": 96
+    },
+    {
+      "approach": "double",
+      "size": 5,
+      "time_ms": 0.001541999154142104,
+      "peak_bytes": 240
+    },
+    {
+      "approach": "space",
+      "size": 10,
+      "time_ms": 0.0008330007403856143,
+      "peak_bytes": 96
+    },
+    {
+      "approach": "double",
+      "size": 10,
+      "time_ms": 0.0015000005078036338,
+      "peak_bytes": 240
+    },
+    {
+      "approach": "space",
+      "size": 20,
+      "time_ms": 0.0028340000426396728,
+      "peak_bytes": 144
+    },
+    {
+      "approach": "double",
+      "size": 20,
+      "time_ms": 0.002959000994451344,
+      "peak_bytes": 368
+    },
+    {
+      "approach": "space",
+      "size": 30,
+      "time_ms": 0.00504200033901725,
+      "peak_bytes": 144
+    },
+    {
+      "approach": "double",
+      "size": 30,
+      "time_ms": 0.00508299854118377,
+      "peak_bytes": 432
+    },
+    {
+      "approach": "space",
+      "size": 50,
+      "time_ms": 0.009749999662744813,
+      "peak_bytes": 156
+    },
+    {
+      "approach": "double",
+      "size": 50,
+      "time_ms": 0.005999998393235728,
+      "peak_bytes": 436
+    },
+    {
+      "approach": "space",
+      "size": 100,
+      "time_ms": 0.021083000319777057,
+      "peak_bytes": 168
+    },
+    {
+      "approach": "double",
+      "size": 100,
+      "time_ms": 0.007915999958640896,
+      "peak_bytes": 468
+    },
+    {
+      "approach": "space",
+      "size": 250,
+      "time_ms": 0.05533299918170087,
+      "peak_bytes": 204
+    },
+    {
+      "approach": "double",
+      "size": 250,
+      "time_ms": 0.011916999937966466,
+      "peak_bytes": 516
+    },
+    {
+      "approach": "space",
+      "size": 500,
+      "time_ms": 0.16387499999837019,
+      "peak_bytes": 308
+    },
+    {
+      "approach": "double",
+      "size": 500,
+      "time_ms": 0.013916000170866027,
+      "peak_bytes": 584
+    }
+  ]
+}

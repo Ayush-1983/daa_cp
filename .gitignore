@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.cpp-build/
+*.tsbuildinfo

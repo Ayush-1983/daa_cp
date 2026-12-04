@@ -756,6 +756,7 @@ static Result activity_backtrack(int n) {
   return {best, stats};
 }
 
+#ifndef ATLAS_NO_MAIN
 struct Approach {
   const char* problem;
   const char* id;
@@ -827,9 +828,11 @@ static void write_json(const std::string& path, const std::vector<Row>& rows) {
   }
   output << "  ]\n}\n";
 }
+#endif
 
 }  // namespace atlas
 
+#ifndef ATLAS_NO_MAIN
 int main(int argc, char** argv) {
   using namespace atlas;
   const std::string output_path = argc > 1 ? argv[1] : "cpp-benchmarks.generated.json";
@@ -904,3 +907,4 @@ int main(int argc, char** argv) {
   }
   return 0;
 }
+#endif

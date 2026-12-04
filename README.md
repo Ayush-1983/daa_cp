@@ -4,17 +4,33 @@ An animated, editorial exploration of algorithm trade-offs through reversible ex
 
 ## Run
 
+### Start the website
+
 ```bash
-npm install
-npm run benchmark:cpp
+npm ci
 npm run dev
-npm test
-npm run build
+```
+
+Open the local URL printed in the terminal. Leave this terminal running while using the website. The charts use the benchmark data included in the repository.
+
+### Refresh the C++ measurements
+
+To generate fresh measurements, install CMake and a C++17 compiler, then run this command from the project root in a second terminal:
+
+```bash
+npm run benchmark:cpp
 ```
 
 `npm run benchmark:cpp` configures and compiles the C++17 engine with CMake, performs three warm-up runs and nine measured trials, and writes median measurements to `src/data/cpp-benchmarks.generated.json`. Use `npm run build:all` to regenerate native measurements before making a production build.
 
 The generated rows contain native wall-clock time from `std::chrono::steady_clock`, counted algorithm operations, algorithmic-state memory units, and a correctness result checked against a trusted implementation. The UI excludes incorrect methods—such as greedy coin change for amount 6—from the Pareto frontier.
+
+### Run checks
+
+```bash
+npm test
+npm run build
+```
 
 ## Architecture
 
